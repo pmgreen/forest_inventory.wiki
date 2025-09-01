@@ -1,0 +1,1 @@
+Screenshots both desktop and mobile
