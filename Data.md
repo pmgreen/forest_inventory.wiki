@@ -5,7 +5,7 @@ For each subplot surveyed, data is collected for the subplot and for the three f
 ### Data collected for each subplot
 | field | note |
 | ------------- | ------------- |
-| fid | auto-generated |
+| uuid | the unique ID of a given survey |
 | datetime | date and time of survey |
 | Status | 'baseline' or 'initial invasive removal' |
 | surveyors | |
@@ -13,7 +13,6 @@ For each subplot surveyed, data is collected for the subplot and for the three f
 | SectorID | a.k.a transect id |
 | Subplot | |
 | densiometer | |
-| uuid | the unique ID of a given survey |
 
 ### Canopy data 
 | field | note |
