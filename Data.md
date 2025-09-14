@@ -1,4 +1,7 @@
-For each subplot surveyed, data is collected for three forest layers (top to bottom): canopy, adaptive and understory. 
+For each subplot surveyed, data is collected for the subplot and for the three forest layers (top to bottom): 
+* canopy
+* adaptive
+* understory
 
 <img width="30%" alt="image" src="https://github.com/user-attachments/assets/787f0d8d-2e28-4809-9bc2-9c793931b9e4" />
 
