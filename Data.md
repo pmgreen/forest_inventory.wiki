@@ -7,7 +7,7 @@ For each subplot surveyed, data is collected for three forest layers (top to bot
 | ------------- | ------------- |
 | fid | auto-generated |
 | datetime | date and time of survey |
-| Status | |
+| Status | 'baseline' or 'initial invasive removal' |
 | surveyors | |
 | notes | |
 | SectorID | a.k.a transect id |
