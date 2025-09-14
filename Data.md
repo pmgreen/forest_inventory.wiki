@@ -1,6 +1,6 @@
 Data collected in the field
 
-### Tree data collected
+### Data collected for each subplot
 | field | note |
 | ------------- | ------------- |
 | fid | auto-generated |
@@ -12,3 +12,29 @@ Data collected in the field
 | Subplot | |
 | densiometer | |
 | uuid | the unique ID of a given survey |
+
+### Canopy data 
+| field | note |
+| ------------- | ------------- |
+| uuid | |
+| name | |
+| percent | |
+| plotid | |
+| planted | |
+| date | |
+| notes | |
+| transect | |
+| dbh | |
+| distance to tree | |
+| top percent scale | |
+| bottom percent scale | |
+| densiometer | |
+| Seedling count | |
+| visual cover estimate | |
+| browse sign | |
+| Stem count | |
+| ash_health | |
+| observer 2 distance to tree | |
+| observer 2 top percent scale | |
+| observer 2 bottom percent scale | |
+| scientific_name | |
