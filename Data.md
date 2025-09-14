@@ -38,3 +38,47 @@ Data collected in the field
 | observer 2 top percent scale | |
 | observer 2 bottom percent scale | |
 | scientific_name | |
+
+### Understory data
+| field | note |
+| ------------- | ------------- |
+| fid | |
+| uuid | |
+| name | |
+| percent | |
+| plotid | |
+| planted | |
+| date | |
+| notes | |
+| transect | |
+| dbh | |
+| distance to tree | |
+| top percent scale | |
+| bottom percent scale | |
+| densiometer | |
+| Seedling count | |
+| visual cover estimate | |
+| Stem count | |
+| Browse sign | |
+
+
+### Adaptive layer data
+| field | note |
+| ------------- | ------------- |
+| fid | |
+| uuid | |
+| name | |
+| percent | |
+| plotid | |
+| planted | |
+| date | |
+| notes | |
+| transect | |
+| dbh | |
+| distance to tree | |
+| top percent scale | |
+| bottom percent scale | |
+| densiometer | |
+| Seedling count | |
+| Stem count | |
+| Browse sign | |
