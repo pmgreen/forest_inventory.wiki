@@ -2,7 +2,7 @@
 
 ## map
 
-<img width="30%" alt="image" src="https://github.com/user-attachments/assets/7bfd7dca-407a-41bb-b90e-f5725cab4213" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/7bfd7dca-407a-41bb-b90e-f5725cab4213" />
 
 ***
 ## form
