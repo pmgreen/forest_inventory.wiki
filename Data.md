@@ -1,6 +1,6 @@
 For each subplot surveyed, data is collected for the subplot and for the three forest layers:
 
-<img width="20%" alt="image" src="https://github.com/user-attachments/assets/787f0d8d-2e28-4809-9bc2-9c793931b9e4" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/787f0d8d-2e28-4809-9bc2-9c793931b9e4" />
 
 ### Data collected for each subplot
 | field | note |
