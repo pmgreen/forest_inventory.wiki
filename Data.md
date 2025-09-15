@@ -48,8 +48,34 @@ For each subplot surveyed, data is collected for the subplot and for the three f
 | Browse sign | |
 
 ***
-### OG Paper Form
-The tried-and-true paper form being translated to a digital form above. Note the three layers. 
+### Manual Data Collection
+
+#### Paper form
+The tried-and-true paper form being translated to a digital form above. (Note the three layers.) 
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/55c6764e-f9ab-40c0-a041-5adbba140b07" />
 
+#### Paper form is then transcribed into a Google Sheet with the following fields
+| field |
+| ------------- |
+| Data entered by: |
+| Date |
+| Transect ID |
+| Sub-plot/Quadrat # |
+| Baseline (0) or Initial Invasive Removal (1) |
+| Forest layer |
+| Tree Species (botanical) |
+| Common name |
+| Normalized Common name (species name only, lowercase) |
+| # of stems |
+| Ash health scale (0-3) |
+| DBH (inches) |
+| DBH (cm) |
+| Distance to tree (ft) |
+| % Top of tree (observer 1) |
+| % Bottom of tree (observer 1) |
+| Tree Height (ft) (Observer 1) |
+| % Top of tree (observer 2) |
+| % Bottom of tree (observer 2) |
+| Tree Height (ft) (observer 2) |
+| Additional notes: |
