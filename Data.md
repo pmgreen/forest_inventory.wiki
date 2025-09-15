@@ -1,6 +1,6 @@
 For each subplot surveyed, data is collected for the subplot and for the three forest layers:
 
-<img width="30%" alt="image" src="https://github.com/user-attachments/assets/787f0d8d-2e28-4809-9bc2-9c793931b9e4" />
+<img width="20%" alt="image" src="https://github.com/user-attachments/assets/787f0d8d-2e28-4809-9bc2-9c793931b9e4" />
 
 ### Data collected for each subplot
 | field | note |
@@ -47,4 +47,9 @@ For each subplot surveyed, data is collected for the subplot and for the three f
 | Stem count | |
 | Browse sign | |
 
+***
+### OG Paper Form
+The tried-and-true paper form being translated to a digital form above. Note the three layers. 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/55c6764e-f9ab-40c0-a041-5adbba140b07" />
 
