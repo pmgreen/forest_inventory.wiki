@@ -1,3 +1,3 @@
 ### sample webmap
 
-[(FOPOS Forest)](https://pmgreen.github.io/fopos_forest/)
+[FOPOS Forest web map](https://pmgreen.github.io/fopos_forest/)
